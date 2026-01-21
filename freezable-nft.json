@@ -1,0 +1,12 @@
+{
+  "collection": {
+    "address": "8oURCCKSQzJEkmSivBqeg3f9HFKp2LcEqL3fJDAp93Yj",
+    "name": "FreezableCollection"
+  },
+  "asset": {
+    "address": "3qtmoQFiDpdrgNQjxNPJ1xdmYfQP53QocSh4eyWoYUGm",
+    "name": "FreezableAsset#1",
+    "frozen": true
+  },
+  "createdAt": "2026-01-16T13:01:23.366Z"
+}
